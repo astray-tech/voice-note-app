@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cache directory for temporary files -->
+    <cache-path name="shared_templates" path="shared_templates/" />
+    <!-- External cache directory -->
+    <external-cache-path name="external_shared_templates" path="shared_templates/" />
+    <!-- Files directory -->
+    <files-path name="files" path="." />
+    <!-- External files directory -->
+    <external-files-path name="external_files" path="." />
+</paths>

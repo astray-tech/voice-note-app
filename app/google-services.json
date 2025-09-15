@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "244787496376",
+    "project_id": "voicetonote-3308e",
+    "storage_bucket": "voicetonote-3308e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244787496376:android:e61b04e0924c5f7a7b3b4d",
+        "android_client_info": {
+          "package_name": "com.anoweb.voice2notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACC6Vd8PbFOia9CDBEdAGIT-Jhb6Q3r1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
