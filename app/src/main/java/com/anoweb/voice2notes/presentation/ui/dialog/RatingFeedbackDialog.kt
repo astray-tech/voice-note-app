@@ -127,7 +127,8 @@ fun RatingFeedbackDialog(
                     // Star Rating (custom icons)
                     Row(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
+                    )
+                    {
                         repeat(5) { index ->
                             val starIndex = index + 1
                             val starDrawable = if (starIndex <= selectedRating) {
